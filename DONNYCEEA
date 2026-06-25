@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fiq Deals | Produk Viral TikTok</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f5f5f5;
+}
+
+header{
+background:#000;
+color:#fff;
+text-align:center;
+padding:20px;
+}
+
+header h1{
+font-size:32px;
+}
+
+header p{
+margin-top:10px;
+color:#ccc;
+}
+
+.container{
+max-width:1200px;
+margin:auto;
+padding:20px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:20px;
+}
+
+.card{
+background:#fff;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 3px 15px rgba(0,0,0,0.1);
+}
+
+.card img{
+width:100%;
+height:250px;
+object-fit:cover;
+}
+
+.card-content{
+padding:15px;
+}
+
+.card-content h2{
+font-size:20px;
+margin-bottom:10px;
+}
+
+.price{
+font-size:24px;
+font-weight:bold;
+color:#ff0050;
+margin-bottom:10px;
+}
+
+.desc{
+color:#555;
+margin-bottom:15px;
+}
+
+.btn{
+display:block;
+background:#ff0050;
+color:#fff;
+text-align:center;
+padding:12px;
+border-radius:10px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.btn:hover{
+opacity:0.9;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#000;
+color:#fff;
+margin-top:30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🔥 FIQ DEALS 🔥</h1>
+<Wangian feminin yang lembut dan memikat, sesuai untuk penggunaan harian atau acara istimewa. Bau tahan lama dengan sentuhan manis dan elegan yang menaikkan keyakinan diri. Klik link untuk dapatkan harga terbaik Shopee.>Produk Viral TikTok & Shopee Pilihan Hari Ini</p>
+</header>
+
+<div class="container">
+
+<div class="card"><img src="https://raw.githubusercontent.com/s74458760-stack/Fiq-Deals/main/secret.jpg">
+<img src="img src="">
+<div class="card-content">
+<h2>VERY SECRET EMOTION</h2>
+<div class="price">RM37.41</div>
+<div class="desc">
+Perfume very secret emotion dengan pelbagai pilihan Wangian.
+</div>
+<a class="btn" href="https://collshp.com/sr2606?view=storefront="_blank">
+🛒 Beli Sekarang
+</a>
+</div>
+</div>
+
+</div>
+
+<footer>
+© 2026 Fiq Deals | Shopee Affiliate
+</footer>
+
+</body>
+</html>
